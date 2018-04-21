@@ -14,11 +14,11 @@ With ease you can set your application to run in 3 different modes:
 ### Zero Downtime
 
 Due to its architecture, VX aims to deliver functionalities to allow zero downtime migrations.
-The most important feature in the next release, the auto-reload, will be able to accomplish that.
+The most important feature to be released, the auto-reload, will be able to accomplish that.
 
 As new routes can be created on the fly to run any handler, temporary routes can be created to guarantee the integrity of new handlers running in a new environment.
 
-After that, the new handler can be replaced from a permanent route, where the application will auto-reload only that route to start using the newly assigned handler.
+After that, the new handler can be replaced by a permanent route, where the application will auto-reload only that route to start using the newly assigned handler.
 
 It's an extra option when using a Canary approach is not available due to the lack of additional environments.
 
